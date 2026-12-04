@@ -1,0 +1,25 @@
+# dependencias
+node_modules
+
+# compilación de Next.js
+.next
+out
+build
+*.tsbuildinfo
+next-env.d.ts
+
+# variables de entorno (claves): nunca subir
+.env*
+!.env.example
+
+# Vercel
+.vercel
+
+# videos originales sin comprimir (el sitio usa los -web.mp4)
+public/video/portada.mp4
+public/video/mundo.mp4
+public/video/radioportada.mp4
+
+# sistema
+.DS_Store
+*.log
