@@ -12,7 +12,7 @@ export function ServicesSection() {
   const { tabsRef, markers, cards, shades, top, active, out, goTo } = useStackedCards(ids);
 
   return (
-    <section id="servicios" aria-labelledby="servicios-titulo" className="relative z-10 bg-bg">
+    <section id="servicios" aria-labelledby="servicios-titulo" className="relative z-10">
       <div className="mx-auto max-w-[1640px] px-4 pb-16 pt-40 md:px-8">
         <Eyebrow className="text-center">Servicios</Eyebrow>
         <h2

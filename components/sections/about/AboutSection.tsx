@@ -6,7 +6,7 @@ import { Principles } from "./Principles";
 
 export function AboutSection() {
   return (
-    <section id="nosotros" aria-labelledby="nosotros-titulo" className="relative z-10 scroll-mt-24 bg-bg">
+    <section id="nosotros" aria-labelledby="nosotros-titulo" className="relative z-10 scroll-mt-24">
       <Container className="pb-10 pt-36">
         <div className="mb-8 flex items-center gap-3.5">
           <span className="size-2 rounded-full bg-accent shadow-[0_0_12px_#FF5A1F]" />

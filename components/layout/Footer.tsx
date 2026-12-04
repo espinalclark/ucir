@@ -23,7 +23,7 @@ export function Footer() {
   ].filter((s) => s.href && s.href !== "#");
 
   return (
-    <footer id="contacto" className="relative z-10 scroll-mt-24 overflow-hidden bg-bg px-4 pb-12 pt-24 md:px-6">
+    <footer id="contacto" className="relative z-10 scroll-mt-24 overflow-hidden px-4 pb-12 pt-24 md:px-6">
       {/* Haz de luz azul */}
       <div aria-hidden="true" className="pointer-events-none absolute -top-44 left-1/2 h-[900px] w-[720px] -translate-x-1/2 bg-[radial-gradient(closest-side,rgba(45,120,255,.55),rgba(30,80,200,.18)_55%,transparent)] blur-[50px]" />
 

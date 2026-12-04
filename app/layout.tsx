@@ -2,6 +2,9 @@ import type { Metadata, Viewport } from "next";
 import { headers } from "next/headers";
 import { Funnel_Display, DM_Sans, DM_Mono } from "next/font/google";
 import { site } from "@/content/site";
+import { SmoothScroll } from "@/components/effects/SmoothScroll";
+import { SmokeBackground } from "@/components/effects/SmokeBackground";
+import "lenis/dist/lenis.css";
 import "./globals.css";
 
 const funnel = Funnel_Display({ subsets: ["latin"], variable: "--font-funnel", display: "swap" });
@@ -37,7 +40,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       className={`${funnel.variable} ${dmSans.variable} ${dmMono.variable}`}
       suppressHydrationWarning
     >
-      <body className="min-h-dvh bg-bg text-fg">{children}</body>
+      <body className="relative isolate min-h-dvh bg-bg text-fg">
+        <SmokeBackground />
+        <SmoothScroll>{children}</SmoothScroll>
+      </body>
     </html>
   );
 }

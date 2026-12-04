@@ -9,7 +9,7 @@ export function TeamSection() {
   const [active, setActive] = useState(0);
 
   return (
-    <section id="equipo" aria-labelledby="equipo-titulo" className="relative z-10 scroll-mt-24 bg-bg">
+    <section id="equipo" aria-labelledby="equipo-titulo" className="relative z-10 scroll-mt-24">
       <div className="mx-auto max-w-[1320px] px-6 pb-32 pt-24 md:px-8">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>

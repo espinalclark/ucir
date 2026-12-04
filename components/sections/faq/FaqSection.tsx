@@ -13,12 +13,7 @@ export function FaqSection() {
   };
 
   return (
-    <section id="faq" aria-labelledby="faq-titulo" className="relative z-10 scroll-mt-24 overflow-hidden bg-bg">
-      {/* Brillo violeta de fondo (en la fase 10 pasa al fondo global) */}
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-        <div className="absolute left-[35%] top-[15%] h-[75%] w-[45%] bg-[radial-gradient(closest-side,rgba(90,60,140,.22),transparent)] blur-[70px]" />
-        <div className="absolute -right-[5%] top-0 h-[60%] w-[30%] bg-[radial-gradient(closest-side,rgba(70,60,130,.18),transparent)] blur-[70px]" />
-      </div>
+    <section id="faq" aria-labelledby="faq-titulo" className="relative z-10 scroll-mt-24 overflow-hidden">
 
       <div className="relative mx-auto max-w-[1240px] px-6 pb-30 pt-24 md:px-8">
         <h2
